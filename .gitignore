@@ -1,0 +1,13 @@
+build*/
+*-build/
+third_party/openfhe-1.4.0-install/
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.log
+*.timev
+__pycache__/
+.DS_Store

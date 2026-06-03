@@ -1,0 +1,5 @@
+case,k,p,p_within,lifter_design,lifter_total_ms,mismatch,radius_err,cos_err,sin_err,N,logN,log_q,correctness_status
+A0_k2_p4,2,4,2,5-step,11511,0,1.7e-3,8.2e-3,3.5e-3,16384,14,35,pass
+A0_k2_p8,2,8,4,5-step,11592,0,3.5e-3,1.4e-2,1.3e-2,16384,14,35,pass
+A0_k4_p8,4,8,2,5-step,11920,0,6.6e-3,1.9e-2,8.1e-3,16384,14,35,pass
+A0_k8_p8_angle_from_ring,8,8,1,4-step,9252,0,6.9e-3,1.3e-2,7.3e-3,16384,14,35,pass

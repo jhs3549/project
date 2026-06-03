@@ -1,0 +1,6 @@
+method,family,trial,seed,M,k,p,N,logN,multDepth,logQ,lambda_est,reportable,latency_ms,mismatch_count,max_abs_err,mean_abs_err,min_rounding_margin,p01_rounding_margin,median_rounding_margin,rot_lut,conjugations,ct_ct_mult,ct_pt_mult,eval_chebyshev_calls,degree_sum,peak_ram_gb,status,notes
+QAM-FBT,tau=0.18,0,33002,230,8,8,65536,16,24,1320,140.16,1,47539.6,0,3.01784e-07,3.81618e-08,0.5,0.5,0.5,0,0,248,666,16,176,1.18503,REPORTABLE_PASS,E1b standalone exact-decode anchor.
+QAM-FBT,tau=0.18,1,33003,230,8,8,65536,16,24,1320,140.16,1,44807.9,0,3.86408e-07,4.53528e-08,0.5,0.5,0.5,0,0,248,666,16,176,1.27985,REPORTABLE_PASS,E1b standalone exact-decode anchor.
+QAM-FBT,tau=0.18,2,33004,230,8,8,65536,16,24,1320,140.16,1,46129.3,0,1.36562e-07,1.84067e-08,0.5,0.5,0.5,0,0,248,666,16,176,1.37565,REPORTABLE_PASS,E1b standalone exact-decode anchor.
+QAM-FBT,tau=0.18,3,33005,230,8,8,65536,16,24,1320,140.16,1,46703.4,0,1.31079e-07,8.59443e-09,0.5,0.5,0.5,0,0,248,666,16,176,1.47358,REPORTABLE_PASS,E1b standalone exact-decode anchor.
+QAM-FBT,tau=0.10,0,33002,304,8,8,65536,16,24,1320,140.16,1,51894.9,0,2.813e-05,8.39057e-06,0.499972,0.499973,0.499993,0,0,322,888,16,176,1.72918,REPORTABLE_PASS,E1b standalone exact-decode anchor for the larger constellation family.

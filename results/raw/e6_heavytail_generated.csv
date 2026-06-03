@@ -1,0 +1,5 @@
+distribution,samples,sigma,tau,threshold_tau_over_2,max_abs_eta,inside_bound_shape_failure
+gaussian,10000,2.69e-11,4.92e-09,2.46e-09,1.1585090633615907e-10,0
+student_t_df3,10000,2.69e-11,4.92e-09,2.46e-09,5.020872614030646e-10,0
+cauchy,10000,2.69e-11,4.92e-09,2.46e-09,1.1594827586206896e-10,0
+uniform_ring_occupancy,10000,2.69e-11,4.92e-09,2.46e-09,4.659070128660182e-11,0

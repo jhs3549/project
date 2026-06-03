@@ -1,0 +1,3 @@
+anchor,model,alpha,beta,per_b_multiplier,projection_b11_ratio,projection_b13_ratio,note
+full_fit,log_ratio=alpha+beta*b,2.39,-0.37,0.69,,,Fit on b in {3,...,9}; used for trend diagnostics.
+conservative_post_crossover,beta_7_9_anchored_at_b9,,-0.22,0.80,0.27,0.17,Projection used in the paper for b=11 and b=13 timing trend.

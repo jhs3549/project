@@ -1,0 +1,4 @@
+anchor,measurement_type,N,log_QLP,lambda_est,sigma_p,tau,FPR_star,B_cap_or_B_star,reportable,note
+E0_S1a_reportable,post_CtS_backbone_proxy,131072,1260,377.85,3.38892e-10,4.91938e-09,3.46945e-18,58.85,yes,Reportable backbone-proxy margin anchor used for certified geometry.
+S1b_A_k8_t10,lifter_aware_diagnostic,131072,3120,<111,2.69e-11,3.90e-10,3.46945e-18,66.07,no,Diagnostic lifter-aware tap; `t10` names the tau=0.10 constellation family while this row reports the derived noise-scale tau.
+S1b_B_k8_t18,lifter_aware_diagnostic,131072,3120,<111,1.87e-11,2.71e-10,3.46945e-18,67.12,no,Diagnostic lifter-aware tap; `t18` names the tau=0.18 constellation family while this row reports the derived noise-scale tau.

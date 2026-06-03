@@ -1,0 +1,6 @@
+config,N,logN,logQ_or_logQLP,lambda_est,measurement_type,used_for
+E0_backbone_proxy,131072,17,1260,377.85,direct,Distance-first margin certification.
+E7_k8_operational_anchor,65536,16,1320,140.16,direct,r_bd and Area-Law operational anchor.
+E1_standalone,131072,17,1810,235.35,direct,Standalone QAM-FBT table.
+E2_wider_digit,65536,16,1210,158.26,direct,Composed wider-digit and k-ablation tables.
+E8_lifter_validation,16384,14,35,<50,engineering,Lifter circuit-shape validation only; not used as an iso-security headline.

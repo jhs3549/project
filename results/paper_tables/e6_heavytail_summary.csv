@@ -1,0 +1,5 @@
+distribution,scale_protocol,samples_per_distribution,inside_bound_shape_failure,used_claim
+gaussian,MAD/IQR-matched operative scale,10000,0,No implementation-level shape-dependent failure inside |eta| < tau/2.
+student_t_df3,MAD/IQR-matched operative scale,10000,0,No implementation-level shape-dependent failure inside |eta| < tau/2.
+cauchy,MAD/IQR-matched operative scale,10000,0,No implementation-level shape-dependent failure inside |eta| < tau/2.
+uniform_ring_occupancy,adversarial ring-occupancy magnitude pattern,10000,0,No implementation-level shape-dependent failure inside |eta| < tau/2.

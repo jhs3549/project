@@ -1,0 +1,7 @@
+b,k,ni,TAKP_s,TQAM_s,ratio_QAM_over_AKP,mm_AKP,mm_QAM,delta_m_over_slots_pct,decoding_fidelity_tier,peakRAM_GiB
+7,2,64,784.0,496.5,0.63,127,143,0.098,matched,
+7,4,32,772.4,352.1,0.46,122,136,0.085,matched,48.7
+7,8,16,722.5,309.4,0.43,122,135,0.079,matched,69.0
+8,2,128,2323.3,1414.8,0.61,309,8183,48.1,unmatched,
+8,4,64,2303.9,854.3,0.37,321,8230,48.3,unmatched,55.3
+8,8,32,2159.7,600.3,0.28,289,8103,47.7,unmatched,75.4

@@ -1,0 +1,5 @@
+k,note,M,max_deg_Ai,max_deg_Gi,deg_uc_M,ct_ct_mul,ct_pt_mul,latency_s,peakRAM_GiB,mismatch,rot_lut,N,multDepth,tau,seed,lambda_est
+1,AKP-equivalent single-ring anchor,16,15,,15,20,45,28.5,2.57,0,0,131072,35,0.10,33002,235.35
+2,QAM multi-ring,48,23,1,47,54,138,67.8,3.79,0,0,131072,35,0.10,33002,235.35
+4,QAM multi-ring,112,27,3,111,122,324,156.3,4.42,0,0,131072,35,0.10,33002,235.35
+8,QAM multi-ring,304,37,7,303,322,888,384.7,5.89,0,0,131072,35,0.10,33002,235.35

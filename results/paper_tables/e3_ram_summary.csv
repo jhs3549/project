@@ -1,0 +1,11 @@
+case,b,k,measurement_type,peakRAM_GiB,note
+standalone_k1,,1,direct,2.57,AKP-equivalent single-ring anchor from E1 standalone table.
+standalone_k2,,2,direct,3.79,QAM standalone.
+standalone_k4,,4,direct,4.42,QAM standalone.
+standalone_k8,,8,direct,5.89,QAM standalone.
+composed_b5_AKP_after,5,2,direct,43.7,Per-arm composed harness peak after AKP arm; pre-LUT baseline 42.4 GiB.
+composed_b5_QAM_after,5,2,direct,43.7,Per-arm composed harness peak after QAM arm; same observed process peak as AKP.
+kablation_b7_k4,7,4,direct,48.7,Cumulative getrusage peak for k-ablation row.
+kablation_b7_k8,7,8,direct,69.0,Cumulative getrusage peak for k-ablation row.
+kablation_b8_k4,8,4,direct,55.3,Cumulative getrusage peak for k-ablation row.
+kablation_b8_k8,8,8,direct,75.4,Cumulative getrusage peak for k-ablation row.

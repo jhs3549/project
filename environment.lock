@@ -1,0 +1,27 @@
+# Anonymous artifact environment lock
+
+[openfhe]
+version = 1.4.0
+git_commit = aa8a86e1143f1e47d4354bdd757080e903ba5875
+build_type = Release
+native_size = 64
+with_openmp = ON
+cmake_config_dir = third_party/openfhe-1.4.0-install/lib/OpenFHE
+
+[compiler]
+cxx = g++
+cxx_standard = 17
+
+[security_estimator]
+tool = lattice-estimator
+upstream = https://github.com/malb/lattice-estimator
+pinned_commit = 6019056
+runtime = SageMath 10.7
+secret_distribution = sparse_ternary_hw192
+error_distribution = DiscreteGaussian(3.19)
+table = results/paper_tables/e5_isosecurity_summary.csv
+
+[artifact]
+paper_tables = results/paper_tables
+selected_raw_anchors = results/raw
+build_scripts = scripts
